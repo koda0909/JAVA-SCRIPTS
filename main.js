@@ -1,20 +1,20 @@
-// console.log("Hello, World!");
-// console.log("1+20");
-// console.log([1, 2, 3]);
-// console.table([
-//   { 과목: "HTML", 점수: 90 },
-//   { 과목: "python", 점수: 96 },
-//   { 과목: "DB", 점수: 80 },
-// ]);
+console.log("Hello, World!");
+console.log("1+20");
+console.log([1, 2, 3]);
+console.table([
+  { 과목: "HTML", 점수: 90 },
+  { 과목: "python", 점수: 96 },
+  { 과목: "DB", 점수: 80 },
+]);
 
-// var age = 30;          //현재는 사용하지 않는 문법
-const name = "홍길동"; //상수
-let score = 80; //변수
+var age = 30; // 현재는 사용하지 않는 문법
+const name = "홍길동"; // 상수
+let score = 80; // 변수
 score = score + 15;
 
 console.log(score);
-let age = 25;
-// name = "김길동"; //상수는 재할당 불가
+age = 25;
+// name = "김길동"; // 상수는 재할당 불가
 
 // 자료형
 
@@ -40,7 +40,6 @@ console.log(
   course.toLowerCase(),
   course.includes("Basic"),
 );
-
 console.log("3" + 4);
 console.log(Number("a3") * 4); // NaN (Not a Number)
 console.clear();
@@ -50,7 +49,7 @@ console.log(1 == "1"); // "1" 숫자로 형을 변환한 후에 비교연산 : t
 console.log(1 === "1"); // 자료형까지 비교 (이 연산자만 사용한다.)
 
 // false = 0
-console.log(0 == false); //true
+console.log(0 == false); // true
 
 // 나머지 연산 (Moduler) %
 console.log(10 % 3);
@@ -107,11 +106,11 @@ console.log(label);
 const isMember = true,
   hasCoupon = false;
 
-console.log(isMember && hasCoupon); //AND false
-console.log(isMember || hasCoupon); //OR true
-console.log(!isMember); //NOT false
+console.log(isMember && hasCoupon); // AND false
+console.log(isMember || hasCoupon); // OR true
+console.log(!isMember); // NOT false
 
-//반복문
+// 반복문
 /**
 for (초기시작값; 종료조건; 증감){
   반복 로직
@@ -126,7 +125,7 @@ console.log(a); // 2
 
 let b = 1;
 console.log(++b); // 2
-console.log(--b); // 2
+console.log(--b); // 1
 
 // a--; // a = a - 1;
 // --a; // a = a - 1;
@@ -134,23 +133,20 @@ console.log(--b); // 2
 // i : 0, 1, 2, 3, 4
 // 5회 반복
 for (let i = 0; i < 5; i++) {
-  console.log(`${i + 1} 번쨰 반복`);
+  console.log(`${i + 1} 번째 반복`);
 }
 
-// while (조건) <= 조건이 true인동안 계속반복
+// while (조건) <= 조건이 true인 동안 계속 반복
 let amount = 1000;
 let months = 0;
 
 while (amount < 10000) {
   amount = amount * 1.1;
-  // months++;
 
   if (++months === 12) break;
 }
 
-console.log(`${months}개월뒤에 ${Math.round(amount)}원이 된다`);
-
-return;
+console.log(`${months}개월 뒤에 ${Math.round(amount)}원이 된다`);
 
 // 배열에서 값을 하나씩
 const fruits = ["사과", "바나나", "귤"];
@@ -163,12 +159,13 @@ let sum = 0;
 let max = score3[0]; // 72
 
 for (const s of score3) {
-  sum += s; //sum = sum + s;
+  sum += s; // sum = sum + s;
   if (s > max) max = s;
 }
 console.log(`평균 ${sum / score3.length}, 최고 ${max}`);
 // 평균 (), 최고 ()
 console.clear();
+
 // break, continue
 for (let i = 0; i < 10; i++) {
   if (i % 2 === 0) continue; // 짝수는 건너뛴다.
@@ -177,7 +174,6 @@ for (let i = 0; i < 10; i++) {
   console.log(i);
 }
 console.clear();
-// 구구단 for 2번 반복 1단 ~ 9단
 
 // 구구단 for문 2번 반복
 for (let dan = 2; dan <= 9; dan++) {
